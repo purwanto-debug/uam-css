@@ -1,0 +1,43 @@
+#uam-topbar{background:linear-gradient(90deg,#1a3a5c,#0d5c2e);color:#fff;font-size:12px;padding:6px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;position:relative;z-index:9999}
+#uam-topbar a{color:#f0f0f0;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+#uam-topbar a:hover{color:#ffd700}
+.uam-tl,.uam-tr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.uam-ti{width:13px;height:13px}
+.pkp_head{margin-top:0!important}
+.pkp_structure_footer .pkp_footer>*:not(#uam-footer){display:none!important}
+.pkp_structure_footer .pkp_footer{padding:0!important}
+#uam-footer{background:linear-gradient(135deg,#0f2744,#0a3d20);color:#cdd9e5;padding:40px 0 0;font-family:'Inter',sans-serif;font-size:14px}
+.uam-fc{max-width:1100px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.uam-col h4{color:#fff;font-size:13px;font-weight:700;margin:0 0 14px;padding-bottom:7px;border-bottom:2px solid #ffd700;display:inline-block}
+.uam-col p{color:#9db8cc;line-height:1.7;margin:0 0 10px;font-size:13px}
+.uam-col ul{list-style:none;margin:0;padding:0}
+.uam-col ul li{margin-bottom:7px}
+.uam-col ul li a{color:#9db8cc;text-decoration:none;font-size:13px}
+.uam-col ul li a:hover{color:#ffd700}
+.uam-ci{display:flex;align-items:flex-start;gap:9px;margin-bottom:9px;color:#9db8cc;font-size:13px;line-height:1.6}
+.uam-sl{display:flex;gap:9px;margin-top:14px}
+.uam-sb{width:34px;height:34px;border-radius:7px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.uam-sb.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
+.uam-sb.tw{background:#1da1f2}.uam-sb.yt{background:#f00}.uam-sb.fb{background:#1877f2}
+.uam-sb svg{width:17px;height:17px;fill:#fff}
+.uam-ib{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.uam-badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:11px;font-weight:600;padding:3px 9px;border-radius:4px}
+.uam-fb{margin-top:36px;background:rgba(0,0,0,.25);padding:14px 20px;text-align:center;font-size:12px;color:#7a99b0}
+.uam-fb a{color:#9db8cc;text-decoration:none}
+.journals>ul{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px!important;list-style:none!important;padding:0!important;margin:16px 0!important}
+.journals>ul>li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;display:flex!important;align-items:stretch;box-shadow:0 2px 7px rgba(0,0,0,.06);transition:box-shadow .2s,transform .2s;min-height:170px}
+.journals>ul>li:hover{box-shadow:0 5px 18px rgba(0,0,0,.1);transform:translateY(-2px)}
+.journals>ul>li::before{content:"";flex-shrink:0;width:80px;min-width:80px;background:linear-gradient(135deg,#1a3a5c,#0d5c2e);border-right:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center}
+.journals>ul>li>.body{flex:1;padding:13px 15px;display:flex;flex-direction:column;gap:7px}
+.journals>ul>li>.body h3{margin:0!important;font-size:13.5px!important;font-weight:700!important;line-height:1.3!important}
+.journals>ul>li>.body h3 a{color:#1a3a5c!important;text-decoration:none!important}
+.journals>ul>li>.body h3 a:hover{color:#0d5c2e!important}
+.journals>ul>li>.body .description{font-size:12px!important;color:#555!important;display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important;margin:0!important;line-height:1.5!important}
+.journals>ul>li>.body .description p{margin:0!important}
+.journals>ul>li>.body ul.links{list-style:none!important;padding:0!important;margin:auto 0 0!important;display:flex!important;gap:7px!important}
+.journals>ul>li>.body ul.links li{margin:0!important}
+.journals>ul>li>.body ul.links li a{display:inline-block;padding:5px 12px;border-radius:5px;font-size:11.5px;font-weight:600;text-decoration:none!important}
+.journals>ul>li>.body ul.links li.view a{background:#1a3a5c;color:#fff!important}
+.journals>ul>li>.body ul.links li.current a{border:1.5px solid #1a3a5c;color:#1a3a5c!important}
+.journals>ul>li>.body ul.links li.current a:hover{background:#1a3a5c;color:#fff!important}
+@media(max-width:700px){.journals>ul{grid-template-columns:1fr!important}.uam-fc{grid-template-columns:1fr 1fr;gap:20px}}
